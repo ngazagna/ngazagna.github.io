@@ -25,15 +25,14 @@ role: Research Scientist
 #     url: https://ai.sony/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include federated learning, edge AI and computer vision privacy.
+bio: My research interests include AI training, monitorability and safety.
 
 # Interests to show in About widget
 interests:
-  - Federated Learning
+  - Model training/finetuning
   - Stochastic Optimization
+  - AI alignment
   - Edge AI
-  - Computer Vision privacy
-  - Vision Foundation Models
 
 # Education to show in About widget
 education:
@@ -122,11 +121,10 @@ social:
 highlight_name: true
 ---
 
-I am a research scientist in AI.
+I am a research scientist in AI at Qualcomm AI research.
 Before that, I was a PhD student at [Télécom Paris](https://www.telecom-paris.fr/), supervised by [Robert M. Gower](https://gowerrobert.github.io/), and then worked at Sony AI in the Privacy-Preserving Machine Learning team.
-<!-- [Sony AI blog posts](https://ai.sony/blog/blog-035/). -->
 
-I try to **code efficient and reproducible experiments** through tested open source codes.
+I use coding agents, but I still try to produce **modular, tested, reproducible, and human-understandable code**.
 I developed the Python open source package **[RidgeSketch](https://github.com/facebookresearch/RidgeSketch)** (with FAIR New York).
 I also contributed to the Julia suite **[StochOpt](https://github.com/gowerrobert/StochOpt.jl)** and briefly to **[BenchOpt](https://github.com/benchopt/benchOpt)**.
 {style="text-align: justify;"}
